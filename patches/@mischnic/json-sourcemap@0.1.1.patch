@@ -1,0 +1,13 @@
+--- a/dist/index.js	
++++ b/dist/index.js	
+@@ -83,9 +83,9 @@
+     // Let these parsers throw any errors about invalid input
+     let data = dialect === "JSON5" ? (0, ($parcel$interopDefault($hlrUL$json5))).parse(input, reviver) : JSON.parse(input, reviver);
+     let tree = (0, $1adaef8fb7bb1497$export$8f49e4af10703ce3).configure({
+         strict: true,
+-        dialect: dialect === "JSON5" ? "json5" : "json"
++        ...(dialect === "JSON5" ? {dialect: "json5"} : {})
+     }).parse(input);
+     let pointers = new Map();
+     let currentPath = [
+         ""

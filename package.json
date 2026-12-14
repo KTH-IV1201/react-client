@@ -4,7 +4,7 @@
   "description": "An example of cors handling on the frontend",
   "engines": {
     "node": ">=24.0.0",
-    "npm": ">=11.0.0"
+    "npm": ">=12.2.3"
   },
   "dependencies": {
     "@rsbuild/plugin-react": "^2.1.1",
@@ -37,5 +37,14 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "patchedDependencies": {
+    "@mischnic/json-sourcemap@0.1.1": "patches/@mischnic/json-sourcemap@0.1.1.patch"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.30": true,
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.7": true
   }
 }
